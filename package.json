@@ -1,0 +1,28 @@
+{
+  "name": "job-hunt-kit",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node --env-file-if-exists=.env scripts/tracker/server.mjs",
+    "tracker": "node --env-file-if-exists=.env scripts/tracker/cli.mjs",
+    "discover": "node --env-file-if-exists=.env scripts/discover/cli.mjs",
+    "watch": "node scripts/watch/cli.mjs",
+    "test": "node --test 'tests/*.unit.test.mjs' '.agents/skills/**/*.test.mjs'",
+    "test:browser": "PROFILE_DIR=tests/fixtures/profile DIST_DIR=dist-test node scripts/build.mjs && DIST_DIR=dist-test node --test 'tests/*.browser.test.mjs'",
+    "leak-scan": "node scripts/leak-scan.mjs",
+    "hooks": "node scripts/install-hooks.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1"
+  }
+}

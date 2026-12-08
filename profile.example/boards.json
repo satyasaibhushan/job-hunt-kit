@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "boards": {
+    "linkedin": {"enabled": false, "searches": []},
+    "naukri": {"enabled": false, "searches": []},
+    "wellfound": {"enabled": false, "searches": []},
+    "indeed": {"enabled": false, "searches": []},
+    "instahyre": {"enabled": false, "searches": []},
+    "cutshort": {"enabled": false, "searches": []},
+    "hirist": {"enabled": false, "searches": []},
+    "naukrigulf": {"enabled": false, "searches": []},
+    "mygreenhouse": {"enabled": false, "searches": []}
+  }
+}

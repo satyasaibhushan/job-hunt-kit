@@ -1,0 +1,14 @@
+{
+  "titles": [
+    {"name": "platform engineer", "aliases": ["platform engineering"]},
+    {"name": "data engineer", "aliases": ["data engineers", "data engineering"]},
+    {"name": "site reliability", "aliases": ["SRE"]},
+    {"name": "backend", "aliases": ["back end"]}
+  ],
+  "locations": [
+    {"name": "Pune", "aliases": ["Poona"]},
+    {"name": "Ahmedabad", "aliases": []},
+    {"name": "India remote", "aliases": ["India", "anywhere", "worldwide", "globally"]}
+  ],
+  "sources": {"yc": {"enabled": true}, "getro-peakxv": {"enabled": true}, "getro-accel": {"enabled": true}, "hn": {"enabled": true}, "goodfit": {"enabled": true}, "indeed": {"enabled": true}, "naukri": {"enabled": true}}
+}

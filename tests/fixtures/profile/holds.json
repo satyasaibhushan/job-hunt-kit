@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "version": 3,
+  "rule": "Hold large employers until a referral reply arrives.",
+  "companies": [
+    {"name": "Globex", "aliases": ["Globex Corporation"], "jobIds": ["JB-00000000-0000-4000-8000-000000000001"]},
+    {"name": "Initech", "aliases": [], "jobIds": ["JB-00000000-0000-4000-8000-000000000002"]}
+  ]
+}

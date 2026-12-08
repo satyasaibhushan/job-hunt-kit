@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-01",
+  "generatedFrom": ["tests/fixtures/profile/evidence/claim-ledger.md"],
+  "experienceStart": "2021-03-01",
+  "locations": {
+    "preferred": [
+      {"name": "Pune", "aliases": ["Poona"]},
+      {"name": "Ahmedabad", "aliases": []},
+      {"name": "India remote", "aliases": []}
+    ],
+    "acceptable": "Other cities in the home country"
+  },
+  "targetTitles": [
+    {"name": "Platform", "aliases": ["platform engineering"]},
+    {"name": "Data engineer", "aliases": ["data engineering"]},
+    {"name": "Site reliability", "aliases": ["SRE"]},
+    {"name": "Backend", "aliases": ["back-end", "back end"]}
+  ],
+  "skills": [
+    {"name": "Kotlin", "aliases": [], "claims": ["W01"], "where": "Example Logistics"},
+    {"name": "Java", "aliases": [], "claims": ["W01"], "where": "Example Logistics"},
+    {"name": "Kafka", "aliases": ["Apache Kafka"], "claims": ["W02"], "where": "Example Logistics"},
+    {"name": "PostgreSQL", "aliases": ["Postgres"], "claims": ["W02", "S01"], "where": "Example Logistics"},
+    {"name": "Kubernetes", "aliases": ["K8s"], "claims": ["W03"], "where": "Example Logistics"},
+    {"name": "Terraform", "aliases": [], "claims": ["W03"], "where": "Example Logistics"},
+    {"name": "GCP", "aliases": [], "claims": ["W03"], "where": "Example Logistics"},
+    {"name": "SQL", "aliases": [], "claims": [], "where": "Example Logistics"},
+    {"name": "AWS S3", "aliases": ["Amazon S3", "S3"], "claims": ["W04"], "where": "Example Logistics"},
+    {"name": "AWS Kinesis", "aliases": ["Amazon Kinesis", "Kinesis"], "claims": ["W04", "W05"], "where": "Example Logistics"},
+    {"name": "Scala", "aliases": [], "claims": ["W05"], "where": "Example Logistics"},
+    {"name": "Go", "aliases": ["Golang"], "claims": ["S02"], "where": "Side project"},
+    {"name": "Node", "aliases": ["Node.js", "NodeJS"], "claims": ["S01", "S03"], "where": "Side project"},
+    {"name": "Express", "aliases": ["Express.js", "ExpressJS"], "claims": ["S01"], "where": "Side project"}
+  ]
+}

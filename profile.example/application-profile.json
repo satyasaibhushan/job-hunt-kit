@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "confirmedOn": "",
+  "usage": {
+    "precedence": "Confirmed values here win over anything inferred. A value of \"ask-every-time\" means stop and ask before filling it.",
+    "unknowns": "Leave a field empty when it is not confirmed; agents must ask instead of guessing.",
+    "visibility": "Never commit this file. It lives in the gitignored profile/ folder."
+  },
+  "identity": {
+    "legalFirstName": "",
+    "legalLastName": "",
+    "preferredName": "",
+    "currentCity": "",
+    "timeZone": "",
+    "citizenships": [],
+    "workAuthorization": "",
+    "dateOfBirth": "ask-every-time",
+    "voluntaryDemographics": {
+      "gender": "ask-every-time",
+      "race": "ask-every-time",
+      "disabilityStatus": "ask-every-time",
+      "veteranStatus": "ask-every-time"
+    }
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "phoneCountryCode": "",
+    "linkedin": "",
+    "github": "",
+    "portfolio": "",
+    "currentHomeAddress": {
+      "line1": "ask-every-time",
+      "city": "",
+      "state": "",
+      "postalCode": "ask-every-time",
+      "country": ""
+    }
+  },
+  "education": {
+    "degree": "",
+    "field": "",
+    "institution": "",
+    "startYear": "",
+    "endYear": "",
+    "gpa": "ask-every-time"
+  },
+  "employment": {
+    "company": "",
+    "title": "",
+    "startMonth": "",
+    "noticeStatus": "",
+    "noticePeriodDays": "",
+    "availableImmediately": "ask-every-time",
+    "underNonCompeteAgreement": "ask-every-time"
+  },
+  "compensation": {
+    "currency": "",
+    "unit": "",
+    "current": "ask-every-time",
+    "expected": "ask-every-time",
+    "negotiable": "ask-every-time"
+  },
+  "preferences": {
+    "preferredCities": [],
+    "relocation": "ask-every-time",
+    "travel": "ask-every-time",
+    "earlyStageStartup": "ask-every-time"
+  },
+  "skillExperienceYears": {},
+  "categoryExperienceYears": {},
+  "technicalAnswers": {},
+  "employerSpecificAnswers": {},
+  "applicationMessage": "",
+  "applicationPolicy": {
+    "skipAlreadyApplied": true,
+    "deduplicateBy": ["company", "role", "location"],
+    "sourcePriority": [],
+    "emailApplications": "ask-every-time",
+    "resumes": {
+      "default": "",
+      "exactBytesOnly": true
+    }
+  }
+}

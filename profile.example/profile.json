@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "confirmedOn": "",
+  "locale": {
+    "country": "",
+    "timeZone": ""
+  },
+  "targets": {
+    "titles": [],
+    "seniority": "",
+    "payFloor": null,
+    "maxRequiredYears": null,
+    "locations": [],
+    "remote": "ask-every-time",
+    "industries": [],
+    "avoid": []
+  },
+  "strategy": {
+    "weeklyApplicationGoal": null,
+    "channels": [],
+    "followUpDays": 7,
+    "staleDays": 21,
+    "applyMode": "recommend-only",
+    "notes": ""
+  },
+  "nook": {
+    "spaces": {
+      "apply": "",
+      "scout": ""
+    }
+  },
+  "cdp": {
+    "linkedin": "http://127.0.0.1:9223",
+    "wellfound": "http://127.0.0.1:9222"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "confirmedOn": "2026-11-01",
+  "locale": {"country": "India", "timeZone": "Asia/Kolkata"},
+  "targets": {"titles": ["Platform Engineer", "Data Engineer"], "seniority": "mid", "payFloor": null, "maxRequiredYears": null, "locations": ["Pune", "Ahmedabad"], "remote": "yes", "industries": [], "avoid": []},
+  "strategy": {"weeklyApplicationGoal": 8, "channels": ["referral", "direct"], "followUpDays": 7, "staleDays": 21, "applyMode": "recommend-only", "notes": ""},
+  "nook": {"spaces": {"apply": "fixture-apply", "scout": "fixture-scout"}},
+  "cdp": {"linkedin": "http://127.0.0.1:9223", "wellfound": "http://127.0.0.1:9222"}
+}

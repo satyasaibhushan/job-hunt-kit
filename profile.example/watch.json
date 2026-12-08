@@ -1,0 +1,13 @@
+{
+  "titles": [],
+  "locations": [],
+  "sources": {
+    "yc": {"enabled": false},
+    "getro-peakxv": {"enabled": false},
+    "getro-accel": {"enabled": false},
+    "hn": {"enabled": false},
+    "goodfit": {"enabled": false},
+    "indeed": {"enabled": false},
+    "naukri": {"enabled": false}
+  }
+}

@@ -1,0 +1,131 @@
+<div id="tracker">
+  <p id="screen-summary" class="screen-summary" tabindex="-1"></p>
+  <section id="today" data-view-root aria-label="Today" hidden></section>
+  <section id="board" data-view-root aria-label="Board" hidden></section>
+  <section id="research" data-view-root aria-label="Research" hidden>
+    <details id="research-filters" class="research-filters">
+      <summary>Filters</summary>
+      <div class="filter-fields">
+        <label>Filter roles<input id="research-query" type="search" autocomplete="off"></label>
+        <label>Show<select id="research-show"><option value="inbox">Inbox</option><option value="new">New since last visit</option><option value="excluded">Excluded</option><option value="duplicate">Possible duplicates</option><option value="dismissed">Dismissed</option></select></label>
+        <label>Source<select id="research-source"><option value="">All</option></select></label>
+        <label>Fit<select id="research-fit"><option value="">Any</option><option value="strong">Strong</option><option value="fair+">Fair or better</option></select></label>
+        <label>Sort<select id="research-sort"><option value="fit">Best fit</option><option value="recent">Newest</option></select></label>
+      </div>
+    </details>
+    <div id="research-results"></div>
+  </section>
+</div>
+<div id="toast-stack" role="status" aria-live="polite"></div>
+
+<dialog id="role-dialog" aria-labelledby="role-title">
+  <header class="dialog-header">
+    <div id="role-identity"></div>
+    <div id="role-actions" class="dialog-controls">
+      <a id="detail-posting" class="secondary" target="_blank" rel="noopener noreferrer" hidden>Open posting</a>
+      <button id="detail-star" type="button" class="quiet star-button" aria-label="Star role" aria-pressed="false">☆</button>
+      <details id="role-more" class="popover">
+        <summary class="quiet" aria-label="More role actions" title="More role actions">⋯</summary>
+        <div class="popover-panel">
+          <button id="edit-role" type="button" class="quiet">Edit details</button>
+          <button id="research-role" type="button" class="quiet">Back to research</button>
+          <button id="dismiss-role" type="button" class="quiet">Dismiss</button>
+        </div>
+      </details>
+      <button id="close-dialog" type="button" class="quiet icon-button" aria-label="Close" title="Close"></button>
+    </div>
+  </header>
+  <div id="detail-status-row">
+    <p id="detail-status" role="status" hidden></p>
+    <button id="retry-detail" type="button" class="secondary" hidden>Retry loading details</button>
+  </div>
+  <p id="dialog-error" class="field-error" role="alert"></p>
+  <div id="role-details" hidden>
+    <div id="composer"></div>
+    <div id="role-sections"></div>
+  </div>
+  <div id="edit-fields"></div>
+</dialog>
+
+<dialog id="add-dialog" aria-labelledby="add-title">
+  <header class="dialog-header"><h2 id="add-title">Add job</h2><button id="close-add" class="quiet" type="button">Close</button></header>
+  <div id="add-fields"></div>
+</dialog>
+
+<template id="job-form-template">
+  <form id="role-form" novalidate>
+      <fieldset class="form-group">
+        <legend>Basics</legend>
+        <div class="form-grid">
+          <label><span id="label-company">Company</span><input aria-labelledby="label-company" name="company" required maxlength="4000" autocomplete="organization"><small class="field-error" hidden></small></label>
+          <label><span id="label-role">Role</span><input aria-labelledby="label-role" name="role" required maxlength="4000"><small class="field-error" hidden></small></label>
+          <label>Location or work mode<input name="location"></label>
+          <label>Found through<input name="channel"></label>
+          <label class="wide">Posting URL<span class="url-field"><input name="url" type="url"></span></label>
+        </div>
+      </fieldset>
+      <details id="more-details"><summary>More fields</summary>
+      <fieldset class="form-group">
+        <legend>Status and next step</legend>
+        <div class="form-grid">
+          <label>Stage<select name="stage" id="edit-stage"></select></label>
+          <label>Applied on<input name="appliedAt" type="date"></label>
+          <label class="wide">Next step<input name="nextAction"></label>
+          <label>Next step date<input name="nextActionDate" type="date"></label>
+          <label>Last contact<input name="lastContactAt" type="date"></label>
+          <label>Moved forward on<input name="advancedAt" type="date"></label>
+          <label>Closed on<input name="closedAt" type="date"></label>
+          <label>Closed at stage<select name="closedFrom" id="edit-closed-from"><option value="">Not closed</option></select></label>
+          <label class="wide">Why it closed<textarea name="closeReason" rows="3" maxlength="30000"></textarea></label>
+          <div class="wide check-row">
+            <label class="check"><input type="checkbox" name="shortlisted">Keep on my board</label>
+            <label class="check"><input type="checkbox" name="archived">Dismiss or archive this role</label>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset class="form-group">
+        <legend>Notes</legend>
+        <label><span class="sr-only">Notes</span><textarea name="notes" rows="5" maxlength="30000"></textarea></label>
+      </fieldset>
+      <fieldset class="form-group">
+        <legend>Role details</legend>
+        <div class="form-grid">
+          <label>Employment type<input name="employmentType" maxlength="4000"></label>
+          <label>Pay notes<input name="pay"></label>
+          <label class="wide">Experience wording<textarea name="experience" rows="2" maxlength="4000"></textarea></label>
+          <label class="wide">Contact or referral<input name="contact"></label>
+          <label>Requisition or posting ID<input name="requisition"></label>
+          <label>Resume version<input name="resumeVersion"></label>
+          <label class="wide">Company website<input name="companyWebsite" type="url" maxlength="4000"></label>
+          <label class="wide">Company summary<textarea name="companySummary" rows="3" maxlength="30000"></textarea></label>
+          <label class="wide">Skills<textarea name="skills" rows="3" maxlength="30000"></textarea></label>
+          <label class="wide">Responsibilities<textarea name="responsibilities" rows="4" maxlength="30000"></textarea></label>
+          <label class="wide">Requirements<textarea name="requirements" rows="4" maxlength="30000"></textarea></label>
+          <label class="wide">Job description<textarea name="description" rows="8" maxlength="100000"></textarea></label>
+        </div>
+      </fieldset>
+      <fieldset class="form-group source-fields">
+        <legend>Source and system details</legend>
+        <div class="form-grid">
+          <label class="wide">Research queue<input name="queue"></label>
+          <label>Posted date, as stated<input name="postedAtText" maxlength="4000"></label>
+          <label>Checked date, UTC<input name="checkedAt" maxlength="4000"></label>
+          <label class="wide">Source notes<textarea name="sourceNotes" rows="3" maxlength="30000"></textarea></label>
+          <label class="wide">Source provenance and evidence<textarea name="sourceEvidence" rows="4" maxlength="30000" class="mono"></textarea></label>
+        </div>
+      </fieldset>
+      </details>
+    <p id="form-error" class="field-error" role="alert"></p>
+    <div class="form-actions">
+      <button type="button" class="secondary" id="reload-role" hidden>Reload saved role</button>
+      <button type="button" class="quiet" id="cancel-edit">Cancel</button>
+      <button type="submit" class="primary" id="save-role">Save</button>
+    </div>
+  </form>
+</template>
+
+<dialog id="find-dialog" aria-label="Quick find">
+  <label>Company or role<input id="find-query" role="combobox" aria-autocomplete="list" aria-controls="find-results" aria-expanded="false" autocomplete="off"></label>
+  <ul id="find-results" class="job-list" role="listbox" aria-label="Matching roles" hidden></ul>
+  <p id="find-empty" class="muted" role="status" hidden>No roles match.</p>
+</dialog>
